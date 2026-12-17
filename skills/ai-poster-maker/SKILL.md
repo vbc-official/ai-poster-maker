@@ -13,6 +13,8 @@ metadata:
 
 # AI Poster Maker - Thiết Kế Poster Quảng Cáo Hiệu Quả
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này giúp chủ cửa hàng và người làm marketing xây dựng bố cục poster quảng cáo thu hút ánh nhìn trong 3 giây đầu tiên, đảm bảo thông điệp khuyến mãi rõ ràng từ khoảng cách xa, sẵn sàng để in ấn hoặc chạy quảng cáo online.
 
 ## Khi nào kích hoạt (When to Use)
