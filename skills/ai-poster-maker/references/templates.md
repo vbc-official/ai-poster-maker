@@ -1,15 +1,15 @@
-# Mẫu Bố Cục Poster & Ví Dụ Thực Tế — AI Poster Maker
+# Mẫu Bố Cục Poster & Ví Dụ Thực Tế - AI Poster Maker
 
 Tài liệu gồm 2 blueprint bố cục chuẩn (Z-Pattern và F-Pattern) và 1 ví dụ hoàn chỉnh cho cửa hàng tại Việt Nam.
 
 ---
 
-## Mẫu 1: Blueprint Poster Khuyến Mãi / Flash Sale (Z-Pattern — A3 & 4:5)
+## Mẫu 1: Blueprint Poster Khuyến Mãi / Flash Sale (Z-Pattern - A3 & 4:5)
 
 ```markdown
 ### [TẦNG 1: HEADLINE - 20% TRÊN CÙNG]
-- Góc trên trái: [LOGO QUÁN] | Góc trên phải: [NHÃN THỜI GIAN: CHỈ 3 NGÀY 15–17/10]
-- Tiêu đề lớn (In đậm, viết hoa): [TÊN CHƯƠNG TRÌNH — VD: SIÊU SALE ĐỒNG GIÁ]
+- Góc trên trái: [LOGO QUÁN] | Góc trên phải: [NHÃN THỜI GIAN: CHỈ 3 NGÀY 15-17/10]
+- Tiêu đề lớn (In đậm, viết hoa): [TÊN CHƯƠNG TRÌNH - VD: SIÊU SALE ĐỒNG GIÁ]
 
 ### [TẦNG 2 & 3: HERO VISUAL + OFFER - 55% GIỮA]
 - Trung tâm: [Ảnh sản phẩm chủ lực sắc nét, tách nền sạch]
@@ -25,21 +25,21 @@ Tài liệu gồm 2 blueprint bố cục chuẩn (Z-Pattern và F-Pattern) và 1
 
 ---
 
-## Mẫu 2: Blueprint Standee Dịch Vụ / Menu Nổi Bật (F-Pattern — 60×160cm)
+## Mẫu 2: Blueprint Standee Dịch Vụ / Menu Nổi Bật (F-Pattern - 60×160cm)
 
 ```markdown
-### [PHẦN TRÊN — TẦM MẮT 60% CHIỀU CAO]
+### [PHẦN TRÊN - TẦM MẮT 60% CHIỀU CAO]
 - Tiêu đề chính: [TÊN DỊCH VỤ / COMBO MỚI]
 - Mô tả phụ (1 dòng): [Lợi ích cốt lõi cho khách hàng]
-- Danh sách 3–4 điểm nổi bật (căn trái, kèm icon/giá):
-  1. [Sản phẩm/Dịch vụ 1] — [Giá ưu đãi]
-  2. [Sản phẩm/Dịch vụ 2] — [Giá ưu đãi]
-  3. [Sản phẩm/Dịch vụ 3] — [Giá ưu đãi]
+- Danh sách 3-4 điểm nổi bật (căn trái, kèm icon/giá):
+  1. [Sản phẩm/Dịch vụ 1] - [Giá ưu đãi]
+  2. [Sản phẩm/Dịch vụ 2] - [Giá ưu đãi]
+  3. [Sản phẩm/Dịch vụ 3] - [Giá ưu đãi]
 
-### [PHẦN GIỮA-DƯỚI — 25%]
+### [PHẦN GIỮA-DƯỚI - 25%]
 - Hình ảnh minh họa không gian quán hoặc combo sản phẩm.
 
-### [PHẦN ĐÁY — 15% (CHỈ ĐẶT THÔNG TIN PHỤ)]
+### [PHẦN ĐÁY - 15% (CHỈ ĐẶT THÔNG TIN PHỤ)]
 - [QR Đặt lịch / Menu online] | [Hotline] | [Địa chỉ]
 ```
 
@@ -51,10 +51,10 @@ Tài liệu gồm 2 blueprint bố cục chuẩn (Z-Pattern và F-Pattern) và 1
 - **Typography:** Tiêu đề *Montserrat ExtraBold* | Nội dung *Nunito Sans SemiBold*.
 
 **Nội dung phân tầng:**
-1. **Headline:** `KHAI TRƯƠNG RỘN RÀNG` *(cỡ lớn, đỏ cam)* — Phụ đề: `TRÀ SỮA NHÀ LÀM — NGON TỪ VỊ TRÀ TƯƠI`
+1. **Headline:** `KHAI TRƯƠNG RỘN RÀNG` *(cỡ lớn, đỏ cam)* - Phụ đề: `TRÀ SỮA NHÀ LÀM - NGON TỪ VỊ TRÀ TƯƠI`
 2. **Hero Visual:** Ly trà sữa trân châu đường đen sóng sánh cùng 2 ly trà trái cây nhiệt đới đặt giữa nền kem sáng.
-3. **Offer Badge:** Huy hiệu vàng viền đỏ góc phải: `MUA 1 TẶNG 1` *(cỡ cực đại)* — `Size M cùng loại`
-4. **Urgency:** `Duy nhất 03 ngày: 20/10 – 22/10/2026 | Tặng thêm túi giữ nhiệt cho 50 đơn đầu tiên`
+3. **Offer Badge:** Huy hiệu vàng viền đỏ góc phải: `MUA 1 TẶNG 1` *(cỡ cực đại)* - `Size M cùng loại`
+4. **Urgency:** `Duy nhất 03 ngày: 20/10 - 22/10/2026 | Tặng thêm túi giữ nhiệt cho 50 đơn đầu tiên`
 5. **CTA & Contact:** `128 Nguyễn Trãi, Q.5, TP.HCM` | `Hotline/Zalo: 0938.xxx.xxx` | `[QR Google Maps & Đặt Ship]`
 
 **Thông số xuất file:**

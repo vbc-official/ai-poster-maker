@@ -1,6 +1,6 @@
-# AI Poster Maker (`AI-44`)
+# AI Poster Maker
 
-> **Thiết kế poster quảng cáo.** — Dành cho **Chủ cửa hàng** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Marketing`
+> **Thiết kế poster quảng cáo.** - Dành cho **Chủ cửa hàng** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Design, Marketing`
 
 Thiết kế poster quảng cáo.
 
@@ -15,16 +15,12 @@ Thiết kế poster quảng cáo.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Thiết lập Phân cấp Thị giác (Visual Hierarchy 5 Tầng):**
-2. **Chọn Mô hình Bố cục (F-Pattern vs. Z-Pattern):**
-3. **Kiểm tra Độ tương phản & Khả năng đọc từ xa:**
-4. **Chuẩn hóa Thông số Kỹ thuật (Print vs. Digital):**
-5. **Viết Prompt Tạo Ảnh Nền / Hero Visual AI:**
+1. Lỗi thường gặp khi làm Poster Cửa hàng
 
 ## Tài liệu bên trong
 
-- [skills/ai-poster-maker/SKILL.md](./skills/ai-poster-maker/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-poster-maker/references/templates.md](./skills/ai-poster-maker/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-poster-maker/SKILL.md](./skills/ai-poster-maker/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-poster-maker/references/templates.md](./skills/ai-poster-maker/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-poster-maker/` vào thư mục skills tương ứng 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
