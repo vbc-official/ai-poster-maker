@@ -1,0 +1,18 @@
+{
+  "name": "ai-poster-maker",
+  "displayName": "AI Poster Maker (AI-44) — Thiết kế poster quảng cáo",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-poster-maker",
+  "homepage": "https://github.com/vbc-official/ai-poster-maker",
+  "description": "Thiết kế poster quảng cáo. Dành cho Chủ cửa hàng.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Chủ cửa hàng cần làm poster khai trương, giảm giá (Flash Sale, Black Friday, Tết, 8/3), ra mắt món/sản phẩm mới hoặc tuyển dụng nhân viên",
+    "Cần thiết kế standee đặt trước cửa quán, poster dán kính (A3/A4) hoặc banner đăng Facebook/Zalo/TikTok Shop",
+    "Người dùng có thông tin rời rạc (tên sản phẩm, mức giảm, địa chỉ) và cần sắp xếp lại theo thứ tự ưu tiên đọc mắt, chọn màu tương phản và viết prompt tạo ảnh nền/ảnh sản phẩm AI"
+  ]
+}
