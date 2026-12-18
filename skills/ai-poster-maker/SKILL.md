@@ -1,7 +1,7 @@
 ---
 name: ai-poster-maker
 description: >-
-  Use when applying AI Poster Maker: Thiết kế poster quảng cáo cho cửa hàng và chiến dịch marketing theo chuẩn phân cấp thị giác (Headline -> Hero Visual -> Offer -> Urgency -> CTA/QR), tối ưu bố cục F/Z-pattern và thông số in ấn (A3/A4/Standee) lẫn banner số.
+  Use when you need to design promotional posters for print and social | Kích hoạt khi cần thiết kế poster quảng cáo.
 ---
 
 # AI Poster Maker - Thiết Kế Poster Quảng Cáo Hiệu Quả

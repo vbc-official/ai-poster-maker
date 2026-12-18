@@ -51,6 +51,14 @@ Copy `skills/ai-poster-maker/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Cần thiết kế standee đặt trước cửa quán, poster dán kính (A3/A4) hoặc banner đăng Facebook/Zalo/TikTok Shop"*
 - *"Người dùng có thông tin rời rạc (tên sản phẩm, mức giảm, địa chỉ) và cần sắp xếp lại theo thứ tự ưu tiên đọc mắt, chọn màu tương phản và viết prompt tạo ảnh nền/ảnh sản phẩm AI"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Design promotional posters for print and social
+- **Target Audience:** Store Owners
+- **Operating Manual:** See [skills/ai-poster-maker/SKILL.md](./skills/ai-poster-maker/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-poster-maker to design promotional posters for print and social."*
+
 ---
 
 ## License / Giấy phép
